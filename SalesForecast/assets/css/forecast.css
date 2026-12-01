@@ -1,0 +1,206 @@
+/* Forecast Pages CSS Start */
+
+.forecast-container {
+    width: 100%;
+    padding: 25px;
+}
+
+.forecast-filter-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+}
+
+.forecast-filter-group #yearFilterForm {
+    flex-shrink: 0;
+}
+
+.forecast-filter-group .custom-input {
+    height: 42px;
+    border: 1px solid #E5E7EB;
+    border-radius: 10px;
+    font-size: 14px;
+    box-shadow: none;
+    background-color: #fff;
+    width: 180px;
+    min-width: 180px;
+    flex-shrink: 0;
+}
+
+/* Keep title + filters on a single row at all times.
+   On very narrow screens the row scrolls horizontally
+   instead of wrapping the controls onto new lines. */
+.forecast-container .page-header {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 16px;
+}
+
+.forecast-container .page-header h2 {
+    margin: 0;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+@media (max-width: 576px) {
+    .forecast-filter-group .custom-input {
+        width: 150px;
+        min-width: 150px;
+    }
+}
+
+.export-btn {
+    background-color: #5B4CF6;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 0 20px;
+    height: 42px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.export-btn:hover {
+    background-color: #4B3FE0;
+    color: #fff;
+}
+
+/* Reuse dashboard card look, add specific icon colors */
+
+.icon.top-cat {
+    background-color: #EC4899;
+}
+
+.icon.accuracy {
+    background-color: #14B8A6;
+}
+
+.top-category-text {
+    font-size: 20px !important;
+}
+
+.positive {
+    color: #17B26A !important;
+    font-weight: 600;
+}
+
+.negative {
+    color: #DC2626 !important;
+    font-weight: 600;
+}
+
+/* Forecast Summary List (used on both dashboard + details) */
+
+.forecast-summary-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.forecast-summary-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #F1F5F9;
+    font-size: 14px;
+    color: #4B5563;
+}
+
+.forecast-summary-item:last-child {
+    border-bottom: none;
+}
+
+.forecast-summary-item strong {
+    color: #111827;
+    font-size: 15px;
+}
+
+.view-details-btn {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    background-color: #5B4CF6;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 11px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.view-details-btn:hover {
+    background-color: #4B3FE0;
+    color: #fff;
+}
+
+/* Forecast Details Layout */
+
+.forecast-details-layout {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 18px;
+    margin-top: 5px;
+}
+
+.monthly-forecast-chart,
+.forecast-summary-box {
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, .05);
+}
+
+.monthly-forecast-chart .chart-area {
+    height: 320px;
+    margin-top: 15px;
+}
+
+/* Forecast Table Card */
+
+.monthly-forecast-table-card {
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, .05);
+    margin-top: 20px;
+}
+
+.forecast-table {
+    margin: 15px 0 0;
+}
+
+.forecast-table thead th {
+    font-size: 13px;
+    color: #6B7280;
+    font-weight: 600;
+    background-color: #F8FAFC;
+    border-bottom: 1px solid #EEF2F7;
+    padding: 12px 16px;
+    white-space: nowrap;
+}
+
+.forecast-table tbody td {
+    padding: 14px 16px;
+    font-size: 14px;
+    color: #374151;
+    border-bottom: 1px solid #F1F5F9;
+    white-space: nowrap;
+}
+
+.forecast-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.forecast-table tbody tr:hover {
+    background-color: #F8FAFC;
+}
+
+/* Forecast Pages CSS End */

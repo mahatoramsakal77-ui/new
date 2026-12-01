@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ExpenseTracker</title>
+  <style>
+    @media screen and (max-width: 470px){
+      *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      nav{
+        padding: 5px 0px;
+        background-color: rgb(36, 25, 87);
+      }
+      nav ul{
+        position: absolute;
+        font-size: 1rem;
+        background-color: rgb(21, 21, 37);
+        height: 100%;
+        width: 35%;
+        padding: 10px 10px;
+        /* display: none; */
+      }
+      nav ul li{
+        margin-top: 20px;
+        margin-bottom: 20px;
+      }
+      nav ul li a{
+        text-decoration: none;
+        color: white;
+      }
+      nav ul li{
+        list-style: none;
+      }
+      nav .burger-menu{
+        margin-left: 10px;
+        margin-top: 5px;
+      }
+      nav .burger-menu .line{
+        margin-bottom: 5px;
+        height: 1px;
+        width: 25px;
+        border: 2px solid rgb(224, 221, 221);
+      }
+      .exp-nav-hide{
+        display: none;
+      }
+
+      .container{
+        margin-left: 36%;
+        transition:margin-left 0.3s ease-in;
+      }
+    .container .cont-margin-less{
+      margin-left: 5%;
+    }
+
+    }
+  </style>
+</head>
+<body>
+  
+  <nav> 
+      <div class="burger-menu">
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+      </div>
+    <ul class="expenses-nav">
+      <li><a href="#">Expenses Table</a></li>
+      <li><a href="#">Add Expenses</a></li>
+      <li><a href="#">Deleted Expenses</a></li>
+    </ul>
+  </nav>
+
+
+  <div class="container">
+    <form action="" method="post">
+     
+      <div class="form-group">
+        <label for="fname">first name</label>
+        <input type="text" name="fname" id="fname" placeholder="enter your first name">
+      </div>
+
+       <div class="form-group">
+        <label for="mname">middle name</label>
+        <input type="text" name="mname" id="mname" placeholder="enter your middle name">
+      </div>
+
+       <div class="form-group">
+        <label for="lname">last name</label>
+        <input type="text" name="lname" id="lname" placeholder="enter your last name">
+      </div>
+
+       <div class="form-group">
+        <label for="contact">contact No.</label>
+        <input type="contact" name="contact" id="contact" placeholder="enter your contact number">
+      </div>
+
+      <input type="submt" value="Store Expenditure" name="store">
+
+    </form>
+  </div>
+
+
+  <script>
+
+    const burger_menu = document.querySelector(".burger-menu");
+    const expenses_nav = document.querySelector(".expenses-nav");
+    const container = document.querySelector(".container");
+
+    burger_menu.addEventListener("click", (evt) =>{
+      evt.preventDefault();
+      expenses_nav.classList.toggle("exp-nav-hide");
+      container.classList.toggle("cont-margin-less");
+    });
+    
+
+  </script>
+
+</body>
+</html>

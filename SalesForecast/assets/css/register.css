@@ -1,0 +1,36 @@
+*{padding:0;margin:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{min-height:100vh;background:#fff}
+.register-page{min-height:100vh}
+.register-left{background:linear-gradient(180deg,#3B38F2,#1E1A96);color:#fff;padding:45px 58px;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:100vh}
+.register-left .welcome-title{font-size:25px;font-weight:500;margin-bottom:10px}
+.register-left .sub-title{color:#E8E8FF;font-weight:400;margin-bottom:30px}
+.register-image{max-width:100%;width:410px;margin-bottom:28px}
+.register-left .quote{width:82%;color:#F5F5F5;line-height:30px;margin:0}
+.register-right{background:#fff;color:#111;display:flex;justify-content:center;align-items:center;min-height:100vh;padding:35px 45px;overflow-y:auto}
+.register-container{width:100%;max-width:500px}
+.register-logo-box{display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.register-logo{width:58px;margin-right:2px}
+.register-logo-text h4{font-size:20px;font-weight:600;color:#111827;margin:0}
+.register-logo-text p{margin:0;font-size:14px;color:#111827}
+.register-heading{text-align:center;margin-bottom:22px}
+.register-heading h3{font-size:24px;font-weight:500;color:#111827;margin:0 0 5px}
+.register-heading p{font-size:15px;color:#6B7280;margin:0}
+.register-form-group{margin-bottom:15px}
+.register-form-group label{display:block;font-size:14px;font-weight:500;margin-bottom:6px;color:#374151}
+.register-input-group{display:flex;align-items:center;border:1px solid #E5E7EB;border-radius:6px;overflow:hidden;height:43px;background:#fff;transition:border-color .2s,box-shadow .2s}
+.register-input-group:focus-within{border-color:#4338CA;box-shadow:0 0 0 3px rgba(67,56,202,.08)}
+.register-input-group .input-icon{width:50px;height:100%;display:flex;justify-content:center;align-items:center;background:#fff;color:#6B7280;border:none;flex:0 0 50px}
+.register-input{width:100%;height:100%;border:none;outline:none;font-size:14px;padding:0 10px;background:#fff;color:#111827}
+.register-input:focus{outline:none;box-shadow:none}
+.password-toggle{cursor:pointer;flex:0 0 48px!important;width:48px!important}
+.password-toggle:hover{color:#4338CA}
+.password-help{font-size:12px;color:#6B7280;line-height:1.5;margin-top:5px}
+.validation-status{font-size:12px;margin-top:3px;min-height:17px}
+.register-error{font-size:13px;margin:10px 0 12px}
+.register-submit{width:100%;height:44px;border:none;border-radius:6px;background:#4338CA;color:#fff;font-size:16px;font-weight:500;cursor:pointer;transition:.3s}
+.register-submit:hover{background:#312E81}
+.register-submit:disabled{opacity:.7;cursor:not-allowed}
+.register-footer{margin-top:18px;text-align:center;font-size:14px;color:#6B7280}
+.register-footer a{text-decoration:none;color:#4338CA;font-weight:600}
+@media(max-width:991px){.register-left{display:none}.register-right{padding:30px 22px;min-height:100vh}.register-container{max-width:520px}}
+@media(max-width:480px){.register-right{padding:24px 16px}.register-heading h3{font-size:21px}.register-form-group{margin-bottom:13px}.register-logo{width:52px}}

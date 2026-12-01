@@ -1,0 +1,8 @@
+"Monthly Sales Report - September 2026"
+Period,"2026-09-01 to 2026-09-05"
+
+"Total Sales","Total Orders","Total Customers","Average Order Value","Total Profit"
+"4,780.00",1,1,"4,780.00","3,600.00"
+
+"Invoice No",Customer,Date,"Payment Method",Status,Amount
+INV262D05E,"ram sakal mahato",2026-09-05,Cash,Paid,"4,780.00"

@@ -1,0 +1,529 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.main-content{
+    flex:1;
+    background-color:#F6F8FC;
+    margin-left: 245px;
+    min-height: 100vh;
+    padding-top: 60px;
+}
+
+/* Dashboard CSS Start */
+
+.dashboard-layout{
+    display: flex;
+    min-height: 100vh;
+}
+
+.dashboard-content {
+    /* background-color: bisque; */
+    padding: 25px;
+}
+
+/* Dashboard Overview CSS Start */
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.dashboard-header h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #202224;
+    margin: 0;
+}
+
+.date-filter {
+    background-color: #fff;
+    padding: 8px 12px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.05);
+    font-size: 13px;
+    font-weight: 500;
+    color: #555;
+    margin: 0;
+}
+
+.date-filter-field {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.date-filter-field label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #6b7280;
+    margin: 0;
+}
+
+.date-filter-field input {
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    padding: 5px 8px;
+    font-size: 12px;
+    color: #374151;
+    background: #fff;
+    outline: none;
+}
+
+.date-filter-field input:focus {
+    border-color: #6C63FF;
+    box-shadow: 0 0 0 2px rgba(108,99,255,.10);
+}
+
+.date-range-separator {
+    color: #9ca3af;
+    font-weight: 600;
+}
+
+.date-filter-btn {
+    border: 0;
+    background: #6C63FF;
+    color: #fff;
+    width: 32px;
+    height: 32px;
+    border-radius: 7px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.date-filter-btn:hover {
+    opacity: .9;
+}
+
+.date-filter-btn i {
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .dashboard-header {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .date-filter {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+}
+
+/* Dashboard Overview CSS End */
+
+/* Cards CSS Start */
+
+.stats-card {
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow:0 4px 18px rgba(121, 101, 101, 0.05);
+    transition: 0.3s;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.stats-card:hover {
+    transform: translateY(-3px);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 8px;
+}
+
+.card-header p {
+    margin: 0;
+    font-size: 14px;
+    color: #8A8A8A;
+}
+
+.card-header h3 {
+    margin-top: 8px;
+    font-size: 25px;
+    font-weight: 600;
+    color: #1F2937;
+}
+
+.stats-card small {
+    color: #17B26A;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.icon {
+    width: 35px;
+    height: 35px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 18px;
+}
+
+.sales {
+    background-color: #6C63FF;
+}
+
+.orders {
+    background-color: #22C55E;
+}
+
+.customers{
+    background-color: #F59E0B;
+}
+
+.forecast{
+    background-color: #3B82F6;
+}
+
+/* Cards CSS End */
+
+/* Chart Section CSS Start */
+
+.dashboard-chart-wrapper {
+    /* background-color: #8A8A8A; */
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.sales-overview,
+.sales-category {
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow:0 4px 18px rgba(0,0,0,.05);
+}
+
+.section-header {
+    /* margin-bottom: 20px; */
+}
+
+.section-header h4 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1F2937;
+    margin: 0;
+}
+
+.chart-area {
+    width: 100%;
+    height: 260px;
+    position: relative;
+}
+
+.category-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.sales-category .chart-area {
+    width: 220px;
+    height: 220px;
+    flex-shrink: 0;
+}
+
+.category-legend {
+    flex: 1;
+}
+
+.legend-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.legend-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.legend-color {
+    width: 10px;
+    height: 10px;
+    /* border-radius: 50%; */
+}
+
+.legend-item span {
+    font-size: 14px;
+    color: #4B5563;
+}
+
+.legend-value {
+    font-weight: 600;
+    color:#111827;
+}
+
+.electronics {
+    background:#4F46E5;
+}
+
+.clothing {
+    background:#3B82F6;
+}
+
+.home {
+    background:#8B5CF6;
+}
+
+.beauty {
+    background:#F59E0B;
+}
+
+.others {
+    background:#14B8A6;
+}
+
+/* Chart Section CSS End */
+
+ /* Dashboard Bottom Recent Sales Section Start */
+
+.dashboard-bottom {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.recent-sales,
+.top-products {
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow:0 4px 18px rgba(0,0,0,.05);
+}
+
+.recent-sales .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.recent-sales .section-header h4 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #1F2937;
+}
+
+.recent-sales .section-header a {
+    text-decoration: none;
+    color: #4F46E5;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border: 1px solid #E5E7EB;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.recent-sales .section-header a:hover {
+    background-color: #4F46E5;
+    color: #fff;
+}
+
+.recent-sales-table {
+    margin-bottom: 0;
+}
+
+.recent-sales-table > thead > tr > th {
+    background-color: #F8FAFC  !important;
+}
+
+.recent-sales-table thead th {
+    font-size: 13px;
+    color: #6B7280;
+    font-weight: 600;
+    border-bottom: 1px solid #EEF2F7;
+    padding: 12px 16px;
+    background-color: #fff;
+}
+
+.recent-sales-table tbody td {
+    padding: 12px;
+    font-size: 14px;
+    color: #374151;
+    border-bottom: none;
+}
+
+.recent-sales-table tbody tr:hover {
+    background-color:#F8FAFC;
+}
+
+.status {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.completed {
+    background-color: #DCFCE7;
+    color: #16A34A;
+}
+
+ /* Dashboard Bottom Recent Sales Section End */
+
+
+ /* Top Selling Products Section Start */
+
+.top-products .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.top-products .section-header h4 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #1F2937;
+}
+
+.top-products .section-header a {
+    text-decoration: none;
+    color: #4F46E5;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border: 1px solid #E5E7EB;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.top-products .section-header a:hover {
+    background-color: #4F46E5;
+    color: #fff;
+}
+
+.top-products-table {
+    margin-bottom: 0;
+}
+
+.top-products-table thead th {
+    background-color: #F8FAFC !important;
+}
+
+.top-products-table thead th {
+    font-size: 13px;
+    color: #6B7280;
+    font-weight: 600;
+    border-bottom: 1px solid #EEF2F7;
+    padding: 12px 16px;
+}
+
+.top-products-table tbody td{
+    padding: 16px;
+    font-size: 14px;
+    color: #374151;
+    border-bottom: none;
+}
+
+.top-products-table tbody tr:hover {
+    background-color: #F8FAFC;
+}
+
+ /* Top Selling Products Section End */
+
+ 
+/* Clickable dashboard statistic cards */
+.stats-card-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    height: 100%;
+    cursor: pointer;
+}
+
+.stats-card-link:hover,
+.stats-card-link:focus,
+.stats-card-link:active {
+    color: inherit;
+    text-decoration: none;
+}
+
+.stats-card-link .stats-card {
+    height: 100%;
+}
+
+
+/* =====================================================
+   Dashboard responsive/layout hardening
+   ===================================================== */
+.dashboard-content,
+.dashboard-chart-wrapper,
+.dashboard-bottom,
+.sales-overview,
+.sales-category,
+.recent-sales,
+.top-products {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.dashboard-chart-wrapper > *,
+.dashboard-bottom > * {
+    min-width: 0;
+}
+
+.chart-area canvas {
+    display: block;
+    max-width: 100% !important;
+}
+
+.stats-card-link {
+    min-width: 0;
+}
+
+@media (max-width: 1100px) {
+    .dashboard-chart-wrapper,
+    .dashboard-bottom {
+        grid-template-columns: 1fr;
+    }
+
+    .category-wrapper {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .dashboard-content {
+        padding: 16px;
+    }
+
+    .category-wrapper {
+        flex-direction: column;
+    }
+
+    .sales-category .chart-area {
+        width: min(220px, 100%);
+        height: 220px;
+    }
+}

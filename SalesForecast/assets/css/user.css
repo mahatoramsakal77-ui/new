@@ -1,0 +1,22 @@
+/* User Panel uses the Admin Panel visual system intentionally. */
+.user-admin-layout{min-height:100vh;}
+.user-admin-main{min-height:100vh;}
+.user-admin-sidebar{z-index:1040;}
+.user-admin-navbar{z-index:1030;}
+.user-content{padding-top:60px;min-height:100vh;background:#F6F8FC;}
+.user-content .page-heading h1{font-size:22px;font-weight:700;color:#202224;}
+.user-content .card-soft{background:#fff;border-radius:10px;border:0;box-shadow:0 4px 12px rgba(0,0,0,.05);}
+@media(max-width:900px){
+ .user-admin-sidebar{transform:translateX(-100%);transition:transform .2s ease;}
+ .user-admin-sidebar.open{transform:translateX(0);}
+ .user-content{padding-top:60px;}
+}
+
+/* The module pages reuse Admin Panel page markup; avoid a second sidebar offset. */
+.user-content > .main-content,
+.user-content > main.main-content{margin-left:0;padding-top:0;min-height:auto;background:transparent;}
+.user-content > .products-container,
+.user-content > .customers-container,
+.user-content > .categories-container,
+.user-content > .settings-container,
+.user-content > .profile-container{padding-top:0;}

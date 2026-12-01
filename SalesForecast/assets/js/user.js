@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const btn=document.getElementById('menuBtn'),side=document.getElementById('userSidebar');if(btn&&side)btn.addEventListener('click',()=>side.classList.toggle('open'));});

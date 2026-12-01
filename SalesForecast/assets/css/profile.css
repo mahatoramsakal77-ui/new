@@ -1,0 +1,228 @@
+/* Profile Page CSS Start */
+
+.profile-container {
+    width: 100%;
+    padding: 25px;
+}
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+/* Left Card */
+
+.profile-card-left {
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 35px 25px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .06);
+}
+
+.profile-avatar-wrapper {
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid #EEF2FF;
+}
+
+.profile-avatar {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-card-left h4 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #202224;
+    margin-bottom: 4px;
+}
+
+.role-text {
+    font-size: 14px;
+    color: #6B7280;
+    margin-bottom: 20px;
+}
+
+.change-photo-btn {
+    background-color: #5B4CF6;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.change-photo-btn:hover {
+    background-color: #4B3FE0;
+    color: #fff;
+}
+
+/* Right Card */
+
+.profile-card-right {
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .06);
+}
+
+.info-section {
+    margin-bottom: 28px;
+}
+
+.info-section:last-of-type {
+    margin-bottom: 20px;
+}
+
+.info-section-header h5 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #202224;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #EEF2F7;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px 25px;
+}
+
+.info-item label {
+    display: block;
+    font-size: 13px;
+    color: #8A8A8A;
+    margin-bottom: 6px;
+}
+
+.info-item p {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1F2937;
+    margin: 0;
+}
+
+.edit-profile-btn {
+    background-color: #5B4CF6;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.edit-profile-btn:hover {
+    background-color: #4B3FE0;
+    color: #fff;
+}
+
+/* Modals */
+
+.profile-modal {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, .12);
+}
+
+.profile-modal .modal-header {
+    padding: 16px 28px;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+.profile-modal .modal-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #202224;
+}
+
+.profile-modal .modal-body {
+    padding: 28px;
+}
+
+.photo-preview-wrapper {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid #EEF2FF;
+}
+
+.photo-preview-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Profile Page CSS End */
+
+/* Custom Profile Photo File Field */
+.custom-file-upload {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 46px;
+    padding: 6px;
+    border: 1px solid #E5E7EB;
+    border-radius: 9px;
+    background: #fff;
+}
+
+.custom-file-upload input[type="file"] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.choose-file-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    flex: 0 0 auto;
+    margin: 0;
+    padding: 9px 14px;
+    border-radius: 7px;
+    background: #5B4CF6;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.choose-file-btn:hover {
+    background: #4B3FE0;
+    color: #fff;
+}
+
+.selected-file-name {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: #6B7280;
+    font-size: 13px;
+}
+
+.photo-help-text {
+    display: block;
+    margin-top: 7px;
+    color: #8A8A8A;
+    font-size: 12px;
+}

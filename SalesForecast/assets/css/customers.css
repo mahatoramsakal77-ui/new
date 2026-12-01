@@ -1,0 +1,550 @@
+/* Customers Page CSS Start */
+
+.customers-container {
+    width: 100%;
+    padding: 25px;
+}
+
+/* Page Header CSS Start */
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.page-header h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #202224;
+    margin: 0 15px;
+}
+
+/* Page Header CSS End */
+
+
+/* Add Customer Button CSS Start */
+
+.add-customer-btn {
+    background-color: #5B4CF6;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 22px;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.add-customer-btn:hover {
+    background-color: #4B3FE0;
+    color: #fff;
+}
+
+/* Add Customer Button CSS End */
+
+
+/* Customer Card CSS Start */
+
+.customer-card {
+    height: 72vh;
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .06);
+}
+
+/* Customer Card CSS End */
+
+
+/* Search CSS Start */
+
+.search-customer {
+    width: 100%;
+}
+
+.search-input {
+    position: relative;
+    width: 100%;
+}
+
+.search-input input {
+    width: 100%;
+    height: 42px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    padding-left: 42px;
+    font-size: 15px;
+    color: #374151;
+    background-color: #fff;
+}
+
+.search-input i {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #454e5a;
+    font-size: 16px;
+}
+
+/* Search CSS End */
+
+
+/* Table Card CSS Start */
+
+.table-card {
+    margin-top: 15px;
+    border: 1px solid #E9EEF6;
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: #fff;
+}
+
+.customer-table {
+    width: 100%;
+    margin: 0;
+    border-collapse: collapse;
+    vertical-align: middle;
+}
+
+.customer-table thead {
+    background-color: #F9FAFB;
+}
+
+.customer-table thead th {
+    padding: 16px 22px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #111827;
+    background-color: #F8FAFC;
+    border-bottom: 1px solid #E8EDF5;
+    white-space: nowrap;
+}
+
+.customer-table tbody td {
+    padding: 12px 22px;
+    font-size: 14px;
+    color: #111827;
+    font-weight: 500;
+    border-bottom: 1px solid #EEF2F7;
+    vertical-align: middle;
+}
+
+.customer-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.customer-table tbody tr:hover {
+    background-color: #F9FAFB;
+}
+
+/* Column Widths */
+
+.customer-table th:nth-child(1),
+.customer-table td:nth-child(1) {
+    width: 60px;
+}
+
+.customer-table th:nth-child(2),
+.customer-table td:nth-child(2) {
+    width: 220px;
+}
+
+.customer-table th:nth-child(3),
+.customer-table td:nth-child(3) {
+    width: 250px;
+}
+
+.customer-table th:nth-child(4),
+.customer-table td:nth-child(4) {
+    width: 160px;
+}
+
+.customer-table th:nth-child(5),
+.customer-table td:nth-child(5) {
+    width: 120px;
+}
+
+.customer-table th:nth-child(6),
+.customer-table td:nth-child(6) {
+    width: 150px;
+    text-align: center;
+}
+
+/* Table Card CSS End */
+
+
+/* Status CSS Start */
+
+.status-badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.status-badge.active {
+    background-color: #DCFCE7;
+    color: #16A34A;
+}
+
+.status-badge.inactive {
+    background-color: #FEE2E2;
+    color: #DC2626;
+}
+
+/* Status CSS End */
+
+
+/* Customer Action Buttons CSS Start */
+
+.customer-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.customer-action-btn {
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 10px;
+    background-color: #F8FAFC;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: #111827;
+    transition: 0.3s;
+}
+
+.customer-action-btn:hover {
+    background-color: #5B4CF6;
+    color: #fff;
+}
+
+.customer-action-btn i {
+    font-size: 15px;
+}
+
+/* Customer Action Buttons CSS End */
+
+
+/* Pagination CSS Start */
+
+.pagination-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    margin-top: 10px;
+    padding-right: 10px;
+}
+
+.page-arrow {
+    color: #111827;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.page-arrow:hover {
+    color: #5B4CF6;
+}
+
+.page-number {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: #111827;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.page-number.active {
+    background-color: #5B4CF6;
+    color: #fff;
+    box-shadow: 0 6px 14px rgba(91, 76, 246, .25);
+}
+
+/* Pagination CSS End */
+
+
+/* Table Footer CSS Start */
+
+.table-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 10px;
+}
+
+#customerShowingEntries {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #6B7280;
+    font-weight: 500;
+}
+
+/* Table Footer CSS End */
+
+
+/* Customer Modal CSS Start */
+
+.customer-modal {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, .12);
+}
+
+.customer-modal .modal-header {
+    padding: 14px 28px;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+.customer-modal .modal-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #202224;
+}
+
+.customer-modal .modal-body {
+    padding: 22px 28px;
+}
+
+.customer-modal .form-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 6px;
+}
+
+.customer-modal .mb-3 {
+    margin-bottom: 14px !important;
+}
+
+.customer-modal .mb-4 {
+    margin-bottom: 16px !important;
+}
+
+/* Customer Inputs */
+
+.customer-modal .customer-input {
+    height: 44px;
+    border: 1px solid #E5E7EB;
+    border-radius: 10px;
+    box-shadow: none;
+    font-size: 14px;
+}
+
+.customer-modal .customer-input:focus {
+    border-color: #5B4CF6;
+    box-shadow: 0 0 0 .15rem rgba(91, 76, 246, .12);
+}
+
+/* Status Radio */
+
+.customer-modal .customer-status-radio {
+    display: flex;
+    gap: 30px;
+    margin-top: 5px;
+}
+
+.customer-modal .modal-footer {
+    margin-top: 0;
+}
+
+/* Modal Buttons */
+
+.customer-modal .customer-cancel-btn,
+.customer-modal .customer-save-btn {
+    padding: 9px 24px;
+}
+
+/* Cancel Button */
+
+.customer-modal .customer-cancel-btn {
+    background-color: #F8FAFC;
+    color: #374151;
+    border: 1px solid #E5E7EB;
+}
+
+.customer-modal .customer-cancel-btn:hover {
+    background-color: #F1F5F9;
+}
+
+/* Save Button */
+
+.customer-modal .customer-save-btn {
+    background-color: #5B4CF6;
+    color: #fff;
+    border: none;
+}
+
+.customer-modal .customer-save-btn:hover {
+    background-color: #4B3FE0;
+    color: #fff;
+}
+
+/* Remove focus border from X button */
+
+.customer-modal .btn-close:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* =====================================================
+   View Customer Modal
+===================================================== */
+
+.customer-modal {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.12);
+    overflow: hidden;
+}
+
+/* Modal Header */
+
+.customer-modal .modal-header {
+    padding: 18px 28px;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+.customer-modal .modal-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #202224;
+}
+
+
+/* Remove X Button Focus */
+
+.customer-modal .btn-close:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* Modal Body */
+
+.customer-modal .modal-body {
+    padding: 24px 28px;
+}
+
+/* Customer Details */
+
+.customer-view-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 25px;
+    row-gap: 18px;
+}
+
+/* Detail Item */
+
+.customer-detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+/* Label */
+
+.customer-detail-item label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+}
+
+/* Value */
+
+.customer-detail-value {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    padding: 10px 14px;
+    background-color: #F8FAFC;
+    border: 1px solid #E5E7EB;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #111827;
+}
+
+/* Status */
+
+#view_customer_status {
+    width: fit-content;
+    min-height: auto;
+    padding: 6px 14px;
+    border: none;
+    border-radius: 20px;
+    background-color: #DCFCE7;
+    color: #16A34A;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Modal Footer */
+
+.customer-modal .modal-footer {
+    padding: 0 28px 22px 28px;
+}
+
+/* Close Button */
+
+.customer-cancel-btn {
+    padding: 9px 24px;
+    background-color: #F8FAFC;
+    color: #374151;
+    border: 1px solid #E5E7EB;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.customer-cancel-btn:hover {
+    background-color: #F1F5F9;
+    color: #111827;
+}
+
+
+/* =====================================================
+   View Modal Responsive
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .customer-view-details {
+        grid-template-columns: 1fr;
+    }
+
+    .customer-modal .modal-body {
+        padding: 20px;
+    }
+
+    .customer-modal .modal-header {
+        padding: 16px 20px;
+    }
+
+    .customer-modal .modal-footer {
+        padding: 0 20px 20px 20px;
+    }
+
+}
+
+/* Customer Modal CSS End */
+
+
+/* Customers Page CSS End */
